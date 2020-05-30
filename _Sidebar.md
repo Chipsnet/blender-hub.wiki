@@ -1,5 +1,5 @@
 ## English
 
-[link](/)
+[link](./)
 
 ## 日本語
